@@ -1,0 +1,6 @@
+saved_models_archive.zip
+saved_models/bert_sentiment_model/model.safetensors
+__pycache__/
+*.pyc
+.venv/
+venv/
